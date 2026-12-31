@@ -1,0 +1,31 @@
+// Fictional officers. [name en, name mr, position en, position mr, department, member type]
+const PEOPLE = [
+  ['Suresh Patil', 'सुरेश पाटील', 'District Planning Officer', 'जिल्हा नियोजन अधिकारी', 'Planning'],
+  ['Anita Deshmukh', 'अनिता देशमुख', 'Resident Deputy Collector', 'निवासी उपजिल्हाधिकारी', 'Disaster Management'],
+  ['Rajesh Kulkarni', 'राजेश कुलकर्णी', 'Executive Engineer, PWD', 'कार्यकारी अभियंता, सा.बां.', 'Public Works'],
+  ['Meena Jadhav', 'मीना जाधव', 'Executive Engineer, Rural Water Supply', 'कार्यकारी अभियंता, ग्रामीण पाणीपुरवठा', 'Water Supply'],
+  ['Dr. Prakash Sawant', 'डॉ. प्रकाश सावंत', 'District Health Officer', 'जिल्हा आरोग्य अधिकारी', 'Health'],
+  ['Vikas Gaikwad', 'विकास गायकवाड', 'District Supply Officer', 'जिल्हा पुरवठा अधिकारी', 'Food & Civil Supplies'],
+  ['Sunita More', 'सुनीता मोरे', 'Programme Officer, ICDS', 'कार्यक्रम अधिकारी, ICDS', 'Women & Child Development'],
+  ['Mahesh Shinde', 'महेश शिंदे', 'Sub-Divisional Officer', 'उपविभागीय अधिकारी', 'Revenue'],
+  ['Kavita Pawar', 'कविता पवार', 'Deputy Collector (General)', 'उपजिल्हाधिकारी (सामान्य)', 'General Administration'],
+  ['Nitin Bhoir', 'नितीन भोईर', 'District Social Welfare Officer', 'जिल्हा समाजकल्याण अधिकारी', 'Social Welfare'],
+  ['Sanjay Kadam', 'संजय कदम', 'Education Officer', 'शिक्षणाधिकारी', 'Education'],
+  ['Rekha Naik', 'रेखा नाईक', 'Regional Environment Officer', 'प्रादेशिक पर्यावरण अधिकारी', 'Environment'],
+  ['Ashok Mhatre', 'अशोक म्हात्रे', 'District Agriculture Officer', 'जिल्हा कृषी अधिकारी', 'Agriculture'],
+  ['Lata Vartha', 'लता वरठा', 'Project Officer, Tribal Development', 'प्रकल्प अधिकारी, आदिवासी विकास', 'Tribal Development'],
+  ['Deepak Raut', 'दीपक राऊत', 'Skill Development Officer', 'कौशल्य विकास अधिकारी', 'Skill Development'],
+  ['Pooja Chavan', 'पूजा चव्हाण', 'General Manager, Industries Centre', 'महाव्यवस्थापक, उद्योग केंद्र', 'Industries'],
+  ['Ganesh Tare', 'गणेश तरे', 'District Tourism Officer', 'जिल्हा पर्यटन अधिकारी', 'Tourism'],
+  ['Shubhangi Sankhe', 'शुभांगी संखे', 'Project Director, DRDA', 'प्रकल्प संचालक, DRDA', 'Rural Development'],
+  ['Ramesh Gavit', 'रमेश गावित', 'Deputy Superintendent of Police', 'पोलीस उपअधीक्षक', 'Police'],
+  ['Vaishali Patil', 'वैशाली पाटील', 'Water Conservation Officer', 'जलसंधारण अधिकारी', 'Water Conservation'],
+  ['Hemant Joshi', 'हेमंत जोशी', 'Executive Engineer, Irrigation', 'कार्यकारी अभियंता, पाटबंधारे', 'Water Resources'],
+  ['Bharat Tandel', 'भरत तांडेल', 'Assistant Commissioner, Fisheries', 'सहायक आयुक्त, मत्स्यव्यवसाय', 'Fisheries'],
+  ['Dr. Smita Kale', 'डॉ. स्मिता काळे', 'District Animal Husbandry Officer', 'जिल्हा पशुसंवर्धन अधिकारी', 'Animal Husbandry'],
+  ['Yogesh Thakur', 'योगेश ठाकूर', 'District Sports Officer', 'जिल्हा क्रीडा अधिकारी', 'Sports'],
+  ['Amol Desai', 'अमोल देसाई', 'District Informatics Officer', 'जिल्हा सूचना विज्ञान अधिकारी', 'Information Technology'],
+  ['Shalini Dhodi', 'शालिनी धोडी', 'NGO Representative', 'स्वयंसेवी संस्था प्रतिनिधी', 'NGO', 'ngo'],
+];
+
+module.exports = { PEOPLE };
